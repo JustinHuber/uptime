@@ -1,6 +1,6 @@
 const pageConfig = {
   // Title for your status page
-  title: "数字套利 •「AM科技」's Status Page",
+  title: "Cloudflare Status Page",
   // Links shown at the header of your status page, could set `highlight` to `true`
   links: [
     { link: 'https://amclubss.com', label: '博客', highlight: true },
@@ -50,14 +50,14 @@ const workerConfig = {
     },
     // Example TCP Monitor
     {
-      id: '809098.xyz',
-      name: 'Blog',
+      id: 'moontv',
+      name: 'moontv',
       // `method` should be `TCP_PING` for tcp monitors
       method: 'GET',
       // `target` should be `host:port` for tcp monitors
-      target: 'https://809098.xyz',
-      tooltip: 'My production server monitor',
-      statusPageLink: 'https://809098.xyz',
+      target: 'https://zouhongqiang-moontv.hf.space',
+      tooltip: 'https://zouhongqiang-moontv.hf.space',
+      statusPageLink: 'https://zouhongqiang-moontv.hf.space',
       timeout: 10000,
     },
   ],
